@@ -7,5 +7,5 @@
 *.pdf
 
 # Directories
-/practice
-/random
+/practice/
+**/random/
