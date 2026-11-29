@@ -6,6 +6,10 @@
 *.docx
 *.pdf
 
+#zip
+*.zip
+*.rar
+
 # Directories
 /practice/
 **/random/
