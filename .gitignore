@@ -2,3 +2,5 @@
 *.out
 *.docx
 *.pdf
+/practice
+/random
