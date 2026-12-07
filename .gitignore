@@ -11,5 +11,5 @@
 *.rar
 
 # Directories
-/practice/
-**/random/
+# /practice/
+# **/random/
