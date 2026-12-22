@@ -1,8 +1,7 @@
 #include <stdio.h>
 
 int main() {
-  int m,n;
-//   int mat[2][2];
+  int m, n;
   printf("Enter no of rows: ");
   scanf("%d",&m);
   printf("Enter no of columns: ");
@@ -20,6 +19,11 @@ int main() {
         printf("%d ",mat[i][j]);
     }
     printf("\n");
+  }
+  for (int i = 0; i < m; i++) {
+    for (int j = 0; j < n; j++) {
+        printf("mat[%d][%d] = %d \n",i,j,mat[i][j]);
+    }
   }
   return 0;
 }
